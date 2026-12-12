@@ -176,8 +176,10 @@ static class Preferences
                 HelpLine.S("3", "Type the band width and press Enter."),
                 HelpLine.H("Options"),
                 HelpLine.T("Angle: angle of the strokes against the path, 60 = equilateral triangles."),
+                HelpLine.T("Corner: Miter, ButtIncoming, ButtOutgoing - like the batt insulation."),
                 HelpLine.T("Rhythm: Continuous over corners, or Restart on every segment."),
-                HelpLine.T("Corners are mitered; the zig-zag is one polyline."),
+                HelpLine.T("Align: Center = the curve runs through the middle of the band. Edge = the curve is one edge of the band; click the side the insulation goes to."),
+                HelpLine.T("DebugDraw: shows the corner cuts on a _debug layer."),
             },
         },
     };

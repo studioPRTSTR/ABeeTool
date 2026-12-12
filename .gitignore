@@ -2,3 +2,7 @@
 build/**
 !build/**/
 !build/**/*.yak
+
+# notes and drafts: keep only the README
+*.md
+!README.md

@@ -81,9 +81,13 @@ Options: `Spacing` (0 = auto), `Corner` (`Miter`, `ButtIncoming`, `ButtOutgoing`
 2. Pick a curve, or press **Enter** to draw a polyline.
 3. Type the band width and press **Enter**.
 
-The zig-zag runs from edge to edge of the band, each stroke at 60° to the path (equilateral triangles). Corners are mitered; the result is one polyline.
+The zig-zag runs from edge to edge of the band, each stroke at 60° to the path (equilateral triangles).
 
-Options: `Angle` (default `60`), `Rhythm` (`Continuous`, `Restart`).
+Options: `Angle` (default `60`), `Corner` (`Miter`, `ButtIncoming`, `ButtOutgoing`), `Rhythm` (`Continuous`, `Restart`), `Align` (`Center`, `Edge`), `DebugDraw`.
+
+`Corner` works like in `A03_BI_BattInsulation`: at a miter the two zig-zags meet on the bisector and are joined into one polyline; at a butt joint one board runs through and the other stops at its edge (separate polylines, grouped).
+
+`Align` `Center`: the curve runs through the middle of the band. `Edge`: the curve is one edge of the band, the insulation fills the full width to one side – click the side, a preview follows the cursor.
 
 ## Development
 
