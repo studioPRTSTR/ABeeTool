@@ -13,7 +13,7 @@
       "email": "contact@studiogruber.at",
       "name": "Manuel Gruber"
     },
-    "description": "A Bee Tool - Rhino 8 tools for architectural drawings: preferences, multi-row dimension chains, batt insulation line. After installing, run ReleaseTheBees once to set it up.",
+    "description": "A Bee Tool - Rhino 8 tools for architectural drawings: preferences, multi-row dimension chains, batt insulation line, hard insulation zig-zag. After installing, run ReleaseTheBees once to set it up.",
     "copyright": "Copyright \u00a9 2026 Manuel Gruber",
     "license": "CC BY-NC 4.0",
     "url": "https://studiogruber.at/",
@@ -155,6 +155,37 @@
           },
           "dark": {
             "bytes": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOwgAADsIBFShKgAAAAYlJREFUSEvtlbFOwzAQhlNGBsQrIHUC4gQxMyMkeAcmliZOWrEwsSCkkgHxBDwDz8DCAEKdaOuEqiwsrExIGJ0TR5dTLuYB+kmRkv/+8118jet5K/5DlmUaLpGoSZDk2l7X41ujNzxSfWOP1bHH3jeK2AQh1Y13qdeEnH9ajXr8aHbaj782wuGyLJS+Nxej0IUwuFt4QxoHysbmD1Sv4Ra3dDUA7J89r7PxIC10OFy0ByvMtsg8oTqGL5DkOhwt24MV5RYUx1TH8AWkemKDFeUWFU4P1Wq6gvALcc3AFfdEXJyYbYimW1jHiYFUv2YWgzef8zjQPfzUlrgTzQLTiMx/OM/2UPWNZzDnZ9aWiLFx/gPTva78zpkAMHC3J9d+oh6pbnAli0Qdujzh6INvgg1UiFhduDxhutDwEVPdUO7x6ybVLa4ZAZ1xIdU9Zwhk/lIPmfN0xGrg9cAERzIczX40PaKJ9lnEqoAjfjeexdRjoH8U+B53u5eWidhzNb5reA7OJ7WnUWQFxx8+7Wtf4z+QXAAAAABJRU5ErkJggg==",
+            "width": 24,
+            "height": 24
+          }
+        }
+      }
+    },
+    {
+      "id": "30db83ba-2693-4b18-9fc2-1c5656bb63c0",
+      "language": {
+        "id": "mcneel.roslyn.csharp",
+        "version": "9.0.*"
+      },
+      "title": "A04_HI_HardInsulation",
+      "uri": "commands/A04_HI_HardInsulation.cs",
+      "image": {
+        "light": {
+          "type": "svg",
+          "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgNjQgNjQiPgogIDxsaW5lIHgxPSIzIiB5MT0iMTAiIHgyPSI2MSIgeTI9IjEwIiBzdHJva2U9IiM4YThhOGEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNSAzIi8+CiAgPGxpbmUgeDE9IjMiIHkxPSI1NCIgeDI9IjYxIiB5Mj0iNTQiIHN0cm9rZT0iIzhhOGE4YSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1IDMiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIzLDM4LjIzIDE5LjMsMTAgNDQuNyw1NCA2MSwyNS43NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY2ZmRjIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiLz4KPC9zdmc+Cg=="
+        },
+        "dark": {
+          "type": "svg",
+          "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiB2aWV3Qm94PSIwIDAgNjQgNjQiPgogIDxsaW5lIHgxPSIzIiB5MT0iMTAiIHgyPSI2MSIgeTI9IjEwIiBzdHJva2U9IiM4YThhOGEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNSAzIi8+CiAgPGxpbmUgeDE9IjMiIHkxPSI1NCIgeDI9IjYxIiB5Mj0iNTQiIHN0cm9rZT0iIzhhOGE4YSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1IDMiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIzLDM4LjIzIDE5LjMsMTAgNDQuNyw1NCA2MSwyNS43NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY2ZmRjIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiLz4KPC9zdmc+Cg=="
+        },
+        "rendered": {
+          "light": {
+            "bytes": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAD8UlEQVR4nL1VbWhbZRR+P26Se5Mmm2HrmMjYbNOWbMntzPxA0Jb984cI0zu0DhSUoctHE0Z1c+pdpj9msXNgKsL8I2PTJYOBG6Ig2E38N0uxZk1qk3Vzo2LbFWeS2zS575H3ZmnTrvbDHz1wLw/ve+55zjnvc+6L0FpYPB6n/OFYUZQKBsAIAb5vfYVYVVWyJslj/uru7j4OAJsKhUJQstnft9KCePrWnkFisr/y/IZzVxljKkLoMMa44iNJ7/4XJoRszOfzXTab7WVK6RcCJwCA85RSESE0U2b4/KS+wVFmlrPmui0br4zvunbx0d25YyOfXLCZi6axsbFiQ0OD4b8YZoyJTqczr2naD/l8vmRUMGsqEBTFzOW/ccwqlPZjTL4qYWuHZjY3ZT9y/v1/WkSqB6KqPwroKILHDqa2Oeqs7wFj7wycfDhixiWpTpv4mPspatw85185xKXwPCZFAeP05VDmWzkymjKqQQh5AumXfIcmoTU47OaqQkpFJctZG0+Y+88L7h9q9x2aAk8g/VTFCYwzksPZfrkz83Ot7ypaBNjtRmAIyiSdKmuTlwZjzT/xQPXX+DrCrKS/LkjOJz3B1HOJBNaV+FIkgHn1cnjU7wkOP0Ta1D4ajWLmDabfJCaxsUzhAB+yhBuBEUwBMtjr6i9pE2epIH3u23/VlEhy4nvl17bZIMYgT6U7BGl9DFFcTy6jdtbcNW4nJukEm/7nePKE6w8lgQw18Y84EVJVQhiEEab1Mxb7W3yPJ7Ywc078ROSmhARrrJT/q3fwpKvfCGQuTn0ICIrrnUKUl5fYi4zghkUxU7YfxQOfNo2zcu6IYLZ9sCOU2XQZ9bGqECrZV5IqlDQVYyKapukRnhjyBod3+g5PgRxK7Zsrc/G+tqkgyJHR23Jo5Ot5B86JALA7lNnySNefIAfSgVkl8UVvOBusZHN/X6tWDeYNDj3LlbbTP7Sruj67F/r9khy5nuFk6jLxFjWlKufO7BU5fH2gVsqezvTTvBPeQGp3ra9RfmUoVsIQp9x/RyDV4nt7Yq6tSpy2hkfTcmjkuwXB+RxgaEd9bCWjr7qTwNXzW6wlpWsTp7Bg+4zvpTe3vkrM1iYT0Q8o8TjlcwXGfXLvd706A8yTQgho68Hbd1B55rQOaA9m+rlfY67IQm+DoKenR+a/2Vwu94soitsFQVgSU9EurzMV0Jc3X3icPNDci++miy5LdnPLutRWM8YWTbvbb7FYtjY2NmaM8svl8j4A8COERELIsthC9BendUto74PfnMnfufX9NunGxTPu12ZMBDoI0d9wOBx1lNJnksmkBa2JKau80CtY4dhoca0Q1vzS/xdXSx1DUfRB6wAAAABJRU5ErkJggg==",
+            "width": 24,
+            "height": 24
+          },
+          "dark": {
+            "bytes": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAD8UlEQVR4nL1VbWhbZRR+P26Se5Mmm2HrmMjYbNOWbMntzPxA0Jb984cI0zu0DhSUoctHE0Z1c+pdpj9msXNgKsL8I2PTJYOBG6Ig2E38N0uxZk1qk3Vzo2LbFWeS2zS575H3ZmnTrvbDHz1wLw/ve+55zjnvc+6L0FpYPB6n/OFYUZQKBsAIAb5vfYVYVVWyJslj/uru7j4OAJsKhUJQstnft9KCePrWnkFisr/y/IZzVxljKkLoMMa44iNJ7/4XJoRszOfzXTab7WVK6RcCJwCA85RSESE0U2b4/KS+wVFmlrPmui0br4zvunbx0d25YyOfXLCZi6axsbFiQ0OD4b8YZoyJTqczr2naD/l8vmRUMGsqEBTFzOW/ccwqlPZjTL4qYWuHZjY3ZT9y/v1/WkSqB6KqPwroKILHDqa2Oeqs7wFj7wycfDhixiWpTpv4mPspatw85185xKXwPCZFAeP05VDmWzkymjKqQQh5AumXfIcmoTU47OaqQkpFJctZG0+Y+88L7h9q9x2aAk8g/VTFCYwzksPZfrkz83Ot7ypaBNjtRmAIyiSdKmuTlwZjzT/xQPXX+DrCrKS/LkjOJz3B1HOJBNaV+FIkgHn1cnjU7wkOP0Ta1D4ajWLmDabfJCaxsUzhAB+yhBuBEUwBMtjr6i9pE2epIH3u23/VlEhy4nvl17bZIMYgT6U7BGl9DFFcTy6jdtbcNW4nJukEm/7nePKE6w8lgQw18Y84EVJVQhiEEab1Mxb7W3yPJ7Ywc078ROSmhARrrJT/q3fwpKvfCGQuTn0ICIrrnUKUl5fYi4zghkUxU7YfxQOfNo2zcu6IYLZ9sCOU2XQZ9bGqECrZV5IqlDQVYyKapukRnhjyBod3+g5PgRxK7Zsrc/G+tqkgyJHR23Jo5Ot5B86JALA7lNnySNefIAfSgVkl8UVvOBusZHN/X6tWDeYNDj3LlbbTP7Sruj67F/r9khy5nuFk6jLxFjWlKufO7BU5fH2gVsqezvTTvBPeQGp3ra9RfmUoVsIQp9x/RyDV4nt7Yq6tSpy2hkfTcmjkuwXB+RxgaEd9bCWjr7qTwNXzW6wlpWsTp7Bg+4zvpTe3vkrM1iYT0Q8o8TjlcwXGfXLvd706A8yTQgho68Hbd1B55rQOaA9m+rlfY67IQm+DoKenR+a/2Vwu94soitsFQVgSU9EurzMV0Jc3X3icPNDci++miy5LdnPLutRWM8YWTbvbb7FYtjY2NmaM8svl8j4A8COERELIsthC9BendUto74PfnMnfufX9NunGxTPu12ZMBDoI0d9wOBx1lNJnksmkBa2JKau80CtY4dhoca0Q1vzS/xdXSx1DUfRB6wAAAABJRU5ErkJggg==",
             "width": 24,
             "height": 24
           }

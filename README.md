@@ -9,6 +9,7 @@ Rhino 8 tools for architectural drawings.
 | <img src="icons/A01_Pre_Preferences.svg" width="32"> | `A01_Pre_Preferences` | Sets the layer each tool draws on. |
 | <img src="icons/A02_Dim_Dimension.svg" width="32"> | `A02_Dim_Dimension` | Multi-row dimension chains: `80` below 1 m, `1.20` from 1 m. |
 | <img src="icons/A03_BI_BattInsulation.svg" width="32"> | `A03_BI_BattInsulation` | Draws the batt insulation line along a curve. |
+| <img src="icons/A04_HI_HardInsulation.svg" width="32"> | `A04_HI_HardInsulation` | Draws the hard insulation line (60° zig-zag) along a curve. |
 | <img src="icons/ReleaseTheBees.svg" width="32"> | `ReleaseTheBees` | Sets ABeeTool up after installing. Run it once. |
 
 ## Install
@@ -22,7 +23,7 @@ Rhino 8 tools for architectural drawings.
 
 ## A01_Pre_Preferences
 
-Run `A01_Pre_Preferences` to set the layer per tool. Further defaults can be set in `Dimension.json` / `BattInsulationLine.json` in `%APPDATA%\ABeeTool\`.
+Run `A01_Pre_Preferences` to set the layer per tool. Further defaults can be set in `Dimension.json` / `BattInsulationLine.json` / `HardInsulationLine.json` in `%APPDATA%\ABeeTool\`.
 
 **Saved configs**: *Save as...* stores the current settings of all tools under a name (e.g. one per office standard or project), *Load* puts one back into the window (click *Save* to use it), *Delete* removes it. They are kept in `%APPDATA%\ABeeTool\configs\<name>\`.
 
@@ -71,6 +72,18 @@ Dimensions are normal Rhino dimensions, grouped per chain.
 Options: `Spacing` (0 = auto), `Corner` (`Miter`, `ButtIncoming`, `ButtOutgoing`), `CrossingLoops` (`Trim`, `Remove`), `Rhythm` (`Continuous`, `Restart`).
 
 ![Corner modes](docs/principle-corners.svg)
+
+---
+
+## A04_HI_HardInsulation
+
+1. Run `A04_HI_HardInsulation`.
+2. Pick a curve, or press **Enter** to draw a polyline.
+3. Type the band width and press **Enter**.
+
+The zig-zag runs from edge to edge of the band, each stroke at 60° to the path (equilateral triangles). Corners are mitered; the result is one polyline.
+
+Options: `Angle` (default `60`), `Rhythm` (`Continuous`, `Restart`).
 
 ## Development
 
